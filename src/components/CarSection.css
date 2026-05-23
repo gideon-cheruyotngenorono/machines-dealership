@@ -1,0 +1,60 @@
+.disabled-section {
+  opacity: 0.6;
+  pointer-events: none; /* Make section mostly unclickable */
+}
+
+/* Re-enable pointer events for the form so users can type */
+.disabled-section .coming-soon-content {
+  pointer-events: auto;
+}
+
+.coming-soon-content {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 3rem;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.coming-soon-content h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--text-secondary);
+}
+
+.coming-soon-content p {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.notify-form {
+  display: flex;
+  gap: 1rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.notify-input {
+  flex-grow: 1;
+  padding: 0.8rem 1rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--text-primary);
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  outline: none;
+  transition: var(--transition);
+}
+
+.notify-input:focus {
+  border-color: var(--accent);
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 600px) {
+  .notify-form {
+    flex-direction: column;
+  }
+}
